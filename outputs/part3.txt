@@ -1,0 +1,124 @@
+title, year, avgRating, numRatings
+"Close Shave, A", 1995, 4.521, 657
+"Usual Suspects, The", 1995, 4.517, 1783
+"Rear Window", 1954, 4.476, 1050
+"Third Man, The", 1949, 4.452, 480
+"Sixth Sense, The", 1999, 4.406, 2459
+"North by Northwest", 1959, 4.384, 1315
+"Silence of the Lambs, The", 1991, 4.352, 2578
+"Chinatown", 1974, 4.339, 1185
+"Manchurian Candidate, The", 1962, 4.333, 765
+"Matrix, The", 1999, 4.316, 2590
+"Strangers on a Train", 1951, 4.305, 482
+"M", 1931, 4.302, 308
+"Notorious", 1946, 4.294, 445
+"Vertigo", 1958, 4.273, 905
+"Shadow of a Doubt", 1943, 4.27, 233
+"Fargo", 1996, 4.255, 2513
+"Seven Days in May", 1964, 4.255, 165
+"Some Folks Call It a Sling Blade", 1993, 4.245, 306
+"L.A. Confidential", 1997, 4.219, 2288
+"Psycho", 1960, 4.219, 1263
+"Touch of Evil", 1958, 4.216, 514
+"Sling Blade", 1996, 4.208, 1177
+"Rebecca", 1940, 4.205, 386
+"Killer, The (Die xue shuang xiong)", 1989, 4.197, 244
+"Lady Vanishes, The", 1938, 4.186, 199
+"Taxi Driver", 1976, 4.184, 1240
+"Charade", 1963, 4.183, 306
+"Arsenic and Old Lace", 1944, 4.168, 672
+"Alien", 1979, 4.16, 2024
+"Green Mile, The", 1999, 4.155, 1222
+"Terminator, The", 1984, 4.152, 2098
+"Reservoir Dogs", 1992, 4.136, 1259
+"Aliens", 1986, 4.126, 1820
+"Die Hard", 1988, 4.122, 1666
+"Seven (Se7en)", 1995, 4.106, 1137
+"Professional, The (a.k.a. Leon: The Professional)", 1994, 4.106, 923
+"Fugitive, The", 1993, 4.103, 1995
+"To Catch a Thief", 1955, 4.102, 443
+"French Connection, The", 1971, 4.099, 861
+"Gaslight", 1944, 4.096, 187
+"Key Largo", 1948, 4.082, 461
+"Dial M for Murder", 1954, 4.079, 379
+"39 Steps, The", 1935, 4.075, 253
+"2001: A Space Odyssey", 1968, 4.069, 1716
+"Terminator 2: Judgment Day", 1991, 4.059, 2649
+"Diva", 1981, 4.054, 257
+"Hunt for Red October, The", 1990, 4.052, 1652
+"Three Days of the Condor", 1975, 4.041, 319
+"Body Heat", 1981, 4.032, 504
+"Suspicion", 1941, 4.012, 167
+"Nikita (La Femme Nikita)", 1990, 4.005, 733
+userId, gender, age, fives
+4277, "M", 35, 571
+4169, "M", 50, 476
+3032, "M", 25, 466
+4448, "M", 25, 434
+5100, "M", 50, 424
+1680, "M", 25, 406
+549, "M", 25, 402
+2909, "M", 25, 396
+3391, "M", 18, 387
+1285, "M", 35, 377
+1835, "M", 25, 367
+2124, "M", 25, 357
+3539, "F", 25, 353
+53, "M", 25, 353
+2507, "M", 25, 334
+5795, "M", 25, 314
+1015, "M", 35, 308
+5954, "M", 45, 301
+3292, "F", 50, 296
+2793, "M", 35, 294
+usersWithMoreThan50Fives
+1390
+title, year, user1Rating, user2Rating
+"Awakenings", 1990, 5, 4
+"Dead Poets Society", 1989, 4, 5
+"Driving Miss Daisy", 1989, 4, 5
+"One Flew Over the Cuckoo's Nest", 1975, 5, 5
+"Saving Private Ryan", 1998, 5, 4
+"To Kill a Mockingbird", 1962, 4, 4
+genre, avgRating, stdRating, numRatings, pctHigh
+"Film-Noir", 4.075, 0.933, 18261, 76.3
+"Documentary", 3.933, 1.033, 7910, 72.3
+"War", 3.893, 1.065, 68527, 69.4
+"Drama", 3.766, 1.046, 354529, 64.4
+"Crime", 3.709, 1.078, 79541, 62.0
+"Animation", 3.685, 1.082, 43293, 61.5
+"Mystery", 3.668, 1.087, 40178, 60.5
+"Musical", 3.666, 1.101, 41533, 60.5
+"Western", 3.638, 1.1, 20683, 59.5
+"Romance", 3.607, 1.067, 147523, 58.0
+"Thriller", 3.57, 1.107, 189680, 57.1
+"Comedy", 3.522, 1.121, 356580, 55.2
+"Action", 3.491, 1.133, 257457, 53.9
+"Adventure", 3.477, 1.129, 133953, 53.0
+"Sci-Fi", 3.467, 1.157, 157294, 52.9
+"Fantasy", 3.447, 1.133, 36301, 51.6
+"Children's", 3.422, 1.161, 72186, 51.6
+"Horror", 3.215, 1.226, 76386, 44.6
+title, year, recommenders, score, avgFromSimilar
+"Little Mermaid, The", 1989, 18, 3.191, 4.5
+"Star Wars: Episode V - The Empire Strikes Back", 1980, 16, 2.689, 4.63
+"Lion King, The", 1994, 16, 2.657, 4.75
+"Shawshank Redemption, The", 1994, 14, 2.306, 4.79
+"Babe", 1995, 14, 2.292, 4.71
+"Star Wars: Episode VI - Return of the Jedi", 1983, 13, 2.199, 4.54
+"Jungle Book, The", 1967, 11, 1.996, 4.45
+"Lady and the Tramp", 1955, 11, 1.962, 4.55
+"Silence of the Lambs, The", 1991, 11, 1.87, 4.55
+"Peter Pan", 1953, 11, 1.868, 4.45
+fromUser, toUser, hops, chain
+1, 2, 2, ["User 1", "Awakenings", "User 2"]
+1, 6040, 2, ["User 1", "Saving Private Ryan", "User 6040"]
+4192, 947, 4, ["User 4192", "Air America", "User 482", "Jewel of the Nile, The", "User 947"]
+4192, 665, 4, ["User 4192", "Air America", "User 198", "Ghostbusters", "User 665"]
+fromUser, toUser, hops, chain
+1, 2, 2, ["User 1", "One Flew Over the Cuckoo's Nest", "User 2"]
+4192, 947, 4, ["User 4192", "Green Mile, The", "User 5996", "Princess Bride, The", "User 947"]
+hops, pairs
+2, 49
+4, 141
+elapsed 6.09 s

@@ -1,0 +1,8 @@
+data/
+*.dat
+*.zip
+.venv/
+__pycache__/
+*.pyc
+.python-version
+import/*.csv

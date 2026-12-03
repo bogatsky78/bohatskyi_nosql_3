@@ -1,0 +1,109 @@
+label, node, degree
+"Movie", "American Beauty", 3430
+"Movie", "Star Wars: Episode IV - A New Hope", 2995
+"Movie", "Star Wars: Episode V - The Empire Strikes Back", 2995
+"Movie", "Star Wars: Episode VI - Return of the Jedi", 2888
+"Movie", "Jurassic Park", 2675
+"Movie", "Saving Private Ryan", 2656
+"Movie", "Terminator 2: Judgment Day", 2652
+"Movie", "Matrix, The", 2593
+"Movie", "Back to the Future", 2585
+"Movie", "Silence of the Lambs, The", 2580
+"Movie", "Men in Black", 2542
+"Movie", "Fargo", 2516
+"Movie", "Raiders of the Lost Ark", 2516
+"Movie", "Sixth Sense, The", 2460
+"Movie", "Braveheart", 2446
+label, nodes, avgDegree, median, p99, maxDegree
+"Movie", 3883, 259.2, 111, 1785, 3430
+"User", 6040, 165.6, 96, 909, 2314
+"Genre", 18, 356.0, 211, 1603, 1603
+label, median, supernodes, maxDegree
+"User", 96, 48, 2314
+"Movie", 109, 170, 3428
+genre, movies, ratingsBehind
+"Drama", 1603, 354529
+"Comedy", 1200, 356580
+"Action", 503, 257457
+"Thriller", 492, 189680
+"Romance", 471, 147523
+"Horror", 343, 76386
+"Adventure", 283, 133953
+"Sci-Fi", 276, 157294
+"Children's", 251, 72186
+"Crime", 211, 79541
+"War", 143, 68527
+"Documentary", 127, 7910
+"Musical", 114, 41533
+"Mystery", 106, 40178
+"Animation", 105, 43293
+"Fantasy", 68, 36301
+"Western", 68, 20683
+"Film-Noir", 44, 18261
+users
+6037
+Plan: "PROFILE"
+Statement: "READ_ONLY"
+Version: ""
+Planner: "COST"
+Runtime: "SLOTTED"
+Time: 146
+DbHits: 716671
+Rows: 1
+Memory (Bytes): 177904
+users
+4150
+Plan: "PROFILE"
+Statement: "READ_ONLY"
+Version: ""
+Planner: "COST"
+Runtime: "SLOTTED"
+Time: 12
+DbHits: 36741
+Rows: 1
+Memory (Bytes): 132616
+coRatedMovies
+3659
+Plan: "PROFILE"
+Statement: "READ_ONLY"
+Version: ""
+Planner: "COST"
+Runtime: "SLOTTED"
+Time: 168
+DbHits: 1444952
+Rows: 1
+Memory (Bytes): 123144
+coRatedMovies
+3360
+Plan: "PROFILE"
+Statement: "READ_ONLY"
+Version: ""
+Planner: "COST"
+Runtime: "SLOTTED"
+Time: 20
+DbHits: 133958
+Rows: 1
+Memory (Bytes): 123144
+neighbours
+6039
+Plan: "PROFILE"
+Statement: "READ_ONLY"
+Version: ""
+Planner: "COST"
+Runtime: "SLOTTED"
+Time: 260
+DbHits: 1692452
+Rows: 1
+Memory (Bytes): 177952
+neighbours
+5782
+Plan: "PROFILE"
+Statement: "READ_ONLY"
+Version: ""
+Planner: "COST"
+Runtime: "SLOTTED"
+Time: 29
+DbHits: 152441
+Rows: 1
+Memory (Bytes): 171784
+elapsed 2.25 s

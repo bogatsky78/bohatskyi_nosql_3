@@ -1,0 +1,6 @@
+[project]
+name = "hw3"
+version = "0.1.0"
+description = "MovieLens 1M knowledge graph in Neo4j"
+requires-python = ">=3.10"
+dependencies = []

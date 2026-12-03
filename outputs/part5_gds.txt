@@ -1,0 +1,294 @@
+graphName, nodeCount, relationshipCount
+"movieGraph", 3883, 100000
+title, year, pageRank, numRatings, coRatedDegree
+"American Beauty", 1999, 9.976, 3428, 672
+"Star Wars: Episode IV - A New Hope", 1977, 9.389, 2991, 696
+"Star Wars: Episode V - The Empire Strikes Back", 1980, 9.362, 2990, 700
+"Raiders of the Lost Ark", 1981, 8.209, 2514, 671
+"Fargo", 1996, 7.299, 2513, 619
+"Silence of the Lambs, The", 1991, 6.993, 2578, 627
+"Godfather, The", 1972, 6.575, 2223, 595
+"Matrix, The", 1999, 6.524, 2590, 589
+"Shawshank Redemption, The", 1994, 6.52, 2227, 596
+"Sixth Sense, The", 1999, 6.487, 2459, 588
+"Saving Private Ryan", 1998, 6.278, 2653, 600
+"Back to the Future", 1985, 6.009, 2583, 586
+"Star Wars: Episode VI - Return of the Jedi", 1983, 5.873, 2883, 579
+"Schindler's List", 1993, 5.823, 2304, 582
+"Pulp Fiction", 1994, 5.73, 2171, 563
+nodePropertiesWritten, ranIterations, didConverge
+3883, 88, TRUE
+graphMovies, title, pageRankRank, popularityRank, rankGain, avgRating
+794, "Hustler, The", 408, 643, 235, 4.24
+794, "Notorious", 425, 645, 220, 4.29
+794, "Sunset Blvd. (a.k.a. Sunset Boulevard)", 397, 614, 217, 4.49
+794, "Mr. Smith Goes to Washington", 486, 699, 213, 4.24
+794, "On the Waterfront", 347, 559, 212, 4.27
+794, "Third Man, The", 387, 597, 210, 4.45
+794, "Treasure of the Sierra Madre, The", 422, 631, 209, 4.29
+794, "Conversation, The", 426, 633, 207, 4.25
+794, "Lost World: Jurassic Park, The", 456, 116, -340, 3.04
+794, "Hook", 713, 372, -341, 3.02
+794, "Entrapment", 680, 328, -352, 3.17
+794, "Arachnophobia", 451, 92, -359, 3.0
+794, "General's Daughter, The", 778, 402, -376, 3.14
+794, "Big Daddy", 699, 319, -380, 3.14
+794, "Romy and Michele's High School Reunion", 765, 346, -419, 3.05
+794, "Honey, I Shrunk the Kids", 643, 191, -452, 2.93
+genre, movies
+"Action", 21
+"Drama", 18
+"Comedy", 15
+"Sci-Fi", 14
+"Thriller", 13
+"Adventure", 10
+"War", 9
+"Crime", 7
+"Romance", 7
+"Horror", 3
+"Children's", 3
+"Fantasy", 2
+"Film-Noir", 2
+"Mystery", 1
+"Animation", 1
+"Musical", 1
+a, co, b
+(:Movie {pageRank: 9.38911117103608, movieId: 260, title: "Star Wars: Episode IV - A New Hope", year: 1977}), [:CO_RATED {weight: 1480}], (:Movie {pageRank: 6.523952856770027, movieId: 2571, title: "Matrix, The", year: 1999})
+(:Movie {pageRank: 9.38911117103608, movieId: 260, title: "Star Wars: Episode IV - A New Hope", year: 1977}), [:CO_RATED {weight: 1667}], (:Movie {pageRank: 8.209113433101392, movieId: 1198, title: "Raiders of the Lost Ark", year: 1981})
+(:Movie {pageRank: 9.38911117103608, movieId: 260, title: "Star Wars: Episode IV - A New Hope", year: 1977}), [:CO_RATED {weight: 1293}], (:Movie {pageRank: 6.008661711832536, movieId: 1270, title: "Back to the Future", year: 1985})
+(:Movie {pageRank: 9.38911117103608, movieId: 260, title: "Star Wars: Episode IV - A New Hope", year: 1977}), [:CO_RATED {weight: 1311}], (:Movie {pageRank: 6.277958999460426, movieId: 2028, title: "Saving Private Ryan", year: 1998})
+(:Movie {pageRank: 9.38911117103608, movieId: 260, title: "Star Wars: Episode IV - A New Hope", year: 1977}), [:CO_RATED {weight: 1960}], (:Movie {pageRank: 9.362043049318267, movieId: 1196, title: "Star Wars: Episode V - The Empire Strikes Back", year: 1980})
+(:Movie {pageRank: 9.38911117103608, movieId: 260, title: "Star Wars: Episode IV - A New Hope", year: 1977}), [:CO_RATED {weight: 1587}], (:Movie {pageRank: 5.873400749215587, movieId: 1210, title: "Star Wars: Episode VI - Return of the Jedi", year: 1983})
+(:Movie {pageRank: 9.38911117103608, movieId: 260, title: "Star Wars: Episode IV - A New Hope", year: 1977}), [:CO_RATED {weight: 1329}], (:Movie {pageRank: 9.975769167907472, movieId: 2858, title: "American Beauty", year: 1999})
+(:Movie {pageRank: 9.362043049318267, movieId: 1196, title: "Star Wars: Episode V - The Empire Strikes Back", year: 1980}), [:CO_RATED {weight: 1311}], (:Movie {pageRank: 6.277958999460426, movieId: 2028, title: "Saving Private Ryan", year: 1998})
+(:Movie {pageRank: 9.362043049318267, movieId: 1196, title: "Star Wars: Episode V - The Empire Strikes Back", year: 1980}), [:CO_RATED {weight: 1283}], (:Movie {pageRank: 6.008661711832536, movieId: 1270, title: "Back to the Future", year: 1985})
+(:Movie {pageRank: 9.362043049318267, movieId: 1196, title: "Star Wars: Episode V - The Empire Strikes Back", year: 1980}), [:CO_RATED {weight: 1313}], (:Movie {pageRank: 9.975769167907472, movieId: 2858, title: "American Beauty", year: 1999})
+(:Movie {pageRank: 9.362043049318267, movieId: 1196, title: "Star Wars: Episode V - The Empire Strikes Back", year: 1980}), [:CO_RATED {weight: 1462}], (:Movie {pageRank: 6.523952856770027, movieId: 2571, title: "Matrix, The", year: 1999})
+(:Movie {pageRank: 9.362043049318267, movieId: 1196, title: "Star Wars: Episode V - The Empire Strikes Back", year: 1980}), [:CO_RATED {weight: 1640}], (:Movie {pageRank: 5.873400749215587, movieId: 1210, title: "Star Wars: Episode VI - Return of the Jedi", year: 1983})
+(:Movie {pageRank: 9.362043049318267, movieId: 1196, title: "Star Wars: Episode V - The Empire Strikes Back", year: 1980}), [:CO_RATED {weight: 1620}], (:Movie {pageRank: 8.209113433101392, movieId: 1198, title: "Raiders of the Lost Ark", year: 1981})
+(:Movie {pageRank: 8.209113433101392, movieId: 1198, title: "Raiders of the Lost Ark", year: 1981}), [:CO_RATED {weight: 1301}], (:Movie {pageRank: 5.873400749215587, movieId: 1210, title: "Star Wars: Episode VI - Return of the Jedi", year: 1983})
+(:Movie {pageRank: 7.298748091098735, movieId: 608, title: "Fargo", year: 1996}), [:CO_RATED {weight: 1376}], (:Movie {pageRank: 9.975769167907472, movieId: 2858, title: "American Beauty", year: 1999})
+(:Movie {pageRank: 6.993114822945152, movieId: 593, title: "Silence of the Lambs, The", year: 1991}), [:CO_RATED {weight: 1398}], (:Movie {pageRank: 9.975769167907472, movieId: 2858, title: "American Beauty", year: 1999})
+(:Movie {pageRank: 6.993114822945152, movieId: 593, title: "Silence of the Lambs, The", year: 1991}), [:CO_RATED {weight: 1339}], (:Movie {pageRank: 7.298748091098735, movieId: 608, title: "Fargo", year: 1996})
+(:Movie {pageRank: 6.51964511390434, movieId: 318, title: "Shawshank Redemption, The", year: 1994}), [:CO_RATED {weight: 1282}], (:Movie {pageRank: 5.823236134497997, movieId: 527, title: "Schindler's List", year: 1993})
+(:Movie {pageRank: 6.51964511390434, movieId: 318, title: "Shawshank Redemption, The", year: 1994}), [:CO_RATED {weight: 1377}], (:Movie {pageRank: 6.993114822945152, movieId: 593, title: "Silence of the Lambs, The", year: 1991})
+(:Movie {pageRank: 6.51964511390434, movieId: 318, title: "Shawshank Redemption, The", year: 1994}), [:CO_RATED {weight: 1318}], (:Movie {pageRank: 9.975769167907472, movieId: 2858, title: "American Beauty", year: 1999})
+(:Movie {pageRank: 6.487179930914174, movieId: 2762, title: "Sixth Sense, The", year: 1999}), [:CO_RATED {weight: 1341}], (:Movie {pageRank: 9.975769167907472, movieId: 2858, title: "American Beauty", year: 1999})
+(:Movie {pageRank: 6.277958999460426, movieId: 2028, title: "Saving Private Ryan", year: 1998}), [:CO_RATED {weight: 1310}], (:Movie {pageRank: 9.975769167907472, movieId: 2858, title: "American Beauty", year: 1999})
+graphName, database, databaseLocation, memoryUsage, sizeInBytes, nodeCount, relationshipCount, configuration, density, creationTime, modificationTime, schema, schemaWithOrientation
+"movieGraph", "neo4j", "local", "", -1, 3883, 100000, {relationshipProjection: {CO_RATED: {aggregation: "DEFAULT", orientation: "UNDIRECTED", type: "CO_RATED", properties: {weight: {property: "weight", aggregation: "DEFAULT", defaultValue: NULL}}, indexInverse: FALSE}}, jobId: "986cb459-1b5b-4899-a71f-1ee81585f40b", nodeProjection: {Movie: {properties: {}, label: "Movie"}}, relationshipProperties: {}, creationTime: 2026-12-01T23:40:55.451642182Z, validateRelationships: FALSE, logProgress: TRUE, readConcurrency: 4, sudo: FALSE, nodeProperties: {}}, 0.00663402461196595, 2026-12-01T23:40:55.451642182Z, 2026-12-01T23:40:55.485278651Z, {graphProperties: {}, relationships: {CO_RATED: {weight: "Float (DefaultValue(NaN), PERSISTENT, Aggregation.NONE)"}}, nodes: {Movie: {}}}, {graphProperties: {}, relationships: {CO_RATED: {properties: {weight: "Float (DefaultValue(NaN), PERSISTENT, Aggregation.NONE)"}, direction: "UNDIRECTED"}}, nodes: {Movie: {}}}
+graphName, nodeCount, relationshipCount
+"userSimilarity", 6040, 100000
+connectedUsers, isolatedUsers
+1220, 4820
+communityCount, modularity, ranLevels, modularities
+4823, 0.15851070558139246, 1, [0.15851070558139246]
+community, size, avgAgeCode, pctFemale, avgRatings
+4276, 792, 30.5, 23.2, 376.0
+868, 240, 26.2, 17.5, 577.0
+1273, 188, 33.3, 21.3, 599.0
+community, size, top3Genres
+4276, 792, ["Drama 20.1%", "Comedy 16.3%", "Action 11.0%"]
+868, 240, ["Comedy 16.9%", "Drama 15.8%", "Action 13.4%"]
+1273, 188, ["Drama 23.6%", "Comedy 17.2%", "Thriller 8.2%"]
+community, size, overRepresented, underRepresented
+4276, 792, ["Documentary x1.15", "Western x1.09", "Drama x1.06"], ["Adventure x0.94", "Animation x0.93"]
+868, 240, ["Children's x1.25", "Action x1.17", "Fantasy x1.15"], ["Film-Noir x0.5", "Documentary x0.49"]
+1273, 188, ["Documentary x1.8", "Film-Noir x1.4", "Musical x1.26"], ["Sci-Fi x0.75", "Action x0.7"]
+community, size, signatureMovies
+4276, 792, ["Blue Velvet", "Raging Bull", "Network", "Do the Right Thing"]
+868, 240, ["Golden Child, The", "View to a Kill, A", "Pelican Brief, The", "Licence to Kill"]
+1273, 188, ["Mona Lisa", "To Be or Not to Be", "Tom Jones", "Best Years of Our Lives, The"]
+graphName, nodeCount, relationshipCount
+"likes", 9571, 575281
+nodesCompared, relationshipsWritten, medianJaccard, maxJaccard
+6038, 60380, 0.2, 0.571
+communityCount, modularity, ranLevels
+12, 0.6354, 3
+community, size, avgAgeCode, pctFemale, top3Genres, overRepresented, underRepresented
+1283, 1301, 32.7, 26.7, ["Drama 21.9%", "Comedy 17.3%", "Action 9.1%"], ["Documentary x1.5", "Film-Noir x1.26", "Musical x1.17"], ["Sci-Fi x0.81", "Action x0.79"]
+3548, 896, 29.3, 16.0, ["Action 21.4%", "Drama 11.3%", "Comedy 10.4%"], ["Action x1.86", "Adventure x1.68", "Sci-Fi x1.39"], ["Film-Noir x0.49", "Documentary x0.26"]
+1771, 850, 33.2, 36.8, ["Drama 30.2%", "Comedy 13.8%", "Thriller 10.0%"], ["Documentary x1.75", "Crime x1.65", "Drama x1.6"], ["Sci-Fi x0.51", "Horror x0.49"]
+3845, 607, 29.3, 27.8, ["Comedy 20.9%", "Drama 19.8%", "Thriller 10.2%"], ["Animation x1.43", "Horror x1.28", "Comedy x1.28"], ["Western x0.56", "Documentary x0.53"]
+4661, 546, 29.7, 16.7, ["Sci-Fi 19.0%", "Action 14.5%", "Drama 10.1%"], ["Sci-Fi x2.75", "Horror x2.61", "Fantasy x1.79"], ["Romance x0.46", "Documentary x0.38"]
+4027, 480, 27.9, 31.0, ["Drama 17.6%", "Comedy 17.1%", "Action 13.1%"], ["Thriller x1.21", "Romance x1.2", "Action x1.14"], ["Film-Noir x0.37", "Documentary x0.34"]
+626, 415, 30.4, 49.4, ["Comedy 34.8%", "Drama 16.2%", "Romance 16.0%"], ["Romance x2.27", "Comedy x2.13", "Animation x1.12"], ["Film-Noir x0.37", "Sci-Fi x0.37"]
+2868, 392, 25.4, 19.9, ["Drama 17.7%", "Comedy 17.2%", "Action 11.7%"], ["Animation x1.32", "Fantasy x1.26", "Sci-Fi x1.14"], ["Mystery x0.74", "Western x0.71"]
+1535, 297, 31.7, 29.0, ["Drama 20.6%", "Comedy 16.5%", "Action 12.1%"], ["Horror x1.39", "Documentary x1.27", "Thriller x1.15"], ["Western x0.55", "Fantasy x0.51"]
+4923, 123, 26.4, 66.7, ["Comedy 17.0%", "Children's 15.3%", "Musical 10.7%"], ["Musical x5.15", "Children's x4.95", "Animation x4.47"], ["Thriller x0.35", "Crime x0.28"]
+community, size, signatureMovies
+1283, 1301, ["Apartment, The", "Crimes and Misdemeanors", "Network", "Being There"]
+3548, 896, ["Highlander", "Clear and Present Danger", "Indiana Jones and the Temple of Doom", "Rock, The"]
+1771, 850, ["Shawshank Redemption, The", "Fargo", "Silence of the Lambs, The", "Schindler's List"]
+3845, 607, ["Austin Powers: The Spy Who Shagged Me", "American Pie", "Talented Mr. Ripley, The", "Fight Club"]
+4661, 546, ["Thing, The", "Day the Earth Stood Still, The", "Invasion of the Body Snatchers", "Brazil"]
+4027, 480, ["Ransom", "Primal Fear", "Firm, The", "You've Got Mail"]
+626, 415, ["Pretty Woman", "Sleepless in Seattle", "Clueless", "American President, The"]
+2868, 392, ["Dead Poets Society", "Dogma", "Ferris Bueller's Day Off", "South Park: Bigger, Longer and Uncut"]
+1535, 297, ["Shanghai Noon", "U-571", "Patriot, The", "Almost Famous"]
+4923, 123, ["Anastasia", "Muppet Christmas Carol, The", "Cinderella", "Sleeping Beauty"]
+relationshipsWritten
+60380
+label, users
+"C1", 1301
+"C2", 896
+"C3", 850
+"C4", 607
+a, s, b
+(:User:C1 {occupation: 20, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1628, age: 18}), [:SIMILAR_JACCARD {score: 0.3148148148148148}], (:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 4276, userId: 2105, age: 25})
+(:User:C1 {occupation: 20, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1628, age: 18}), [:SIMILAR_JACCARD {score: 0.3391812865497076}], (:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1264, age: 25})
+(:User:C1 {occupation: 20, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1628, age: 18}), [:SIMILAR_JACCARD {score: 0.32160804020100503}], (:User:C1 {occupation: 5, gender: "M", tasteCommunity: 1283, community: 1273, userId: 3685, age: 25})
+(:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 4276, userId: 2105, age: 25}), [:SIMILAR_JACCARD {score: 0.3148148148148148}], (:User:C1 {occupation: 20, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1628, age: 18})
+(:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 4276, userId: 2105, age: 25}), [:SIMILAR_JACCARD {score: 0.32228915662650603}], (:User:C1 {occupation: 5, gender: "M", tasteCommunity: 1283, community: 1273, userId: 3685, age: 25})
+(:User:C1 {occupation: 10, gender: "M", tasteCommunity: 1283, community: 1273, userId: 2244, age: 1}), [:SIMILAR_JACCARD {score: 0.32409972299168976}], (:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1325, age: 25})
+(:User:C1 {occupation: 10, gender: "M", tasteCommunity: 1283, community: 1273, userId: 2244, age: 1}), [:SIMILAR_JACCARD {score: 0.30620985010706636}], (:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1586, age: 45})
+(:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 3394, age: 35}), [:SIMILAR_JACCARD {score: 0.28602620087336245}], (:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1586, age: 45})
+(:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 3394, age: 35}), [:SIMILAR_JACCARD {score: 0.31136363636363634}], (:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1333, age: 25})
+(:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1325, age: 25}), [:SIMILAR_JACCARD {score: 0.35046728971962615}], (:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1586, age: 45})
+(:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1325, age: 25}), [:SIMILAR_JACCARD {score: 0.32409972299168976}], (:User:C1 {occupation: 10, gender: "M", tasteCommunity: 1283, community: 1273, userId: 2244, age: 1})
+(:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1325, age: 25}), [:SIMILAR_JACCARD {score: 0.2976190476190476}], (:User:C1 {occupation: 4, gender: "F", tasteCommunity: 1283, community: 4276, userId: 2679, age: 18})
+(:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1325, age: 25}), [:SIMILAR_JACCARD {score: 0.2991913746630728}], (:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 2185, age: 45})
+(:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1333, age: 25}), [:SIMILAR_JACCARD {score: 0.31136363636363634}], (:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 3394, age: 35})
+(:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1333, age: 25}), [:SIMILAR_JACCARD {score: 0.32447817836812143}], (:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1586, age: 45})
+(:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1333, age: 25}), [:SIMILAR_JACCARD {score: 0.31785714285714284}], (:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1264, age: 25})
+(:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 2185, age: 45}), [:SIMILAR_JACCARD {score: 0.2914572864321608}], (:User:C1 {occupation: 10, gender: "M", tasteCommunity: 1283, community: 1273, userId: 2244, age: 1})
+(:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 2185, age: 45}), [:SIMILAR_JACCARD {score: 0.30638297872340425}], (:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1586, age: 45})
+(:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 2185, age: 45}), [:SIMILAR_JACCARD {score: 0.2991913746630728}], (:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1325, age: 25})
+(:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 2185, age: 45}), [:SIMILAR_JACCARD {score: 0.3087248322147651}], (:User:C1 {occupation: 6, gender: "F", tasteCommunity: 1283, community: 1273, userId: 1899, age: 45})
+(:User:C1 {occupation: 4, gender: "F", tasteCommunity: 1283, community: 4276, userId: 2679, age: 18}), [:SIMILAR_JACCARD {score: 0.2976190476190476}], (:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1325, age: 25})
+(:User:C1 {occupation: 5, gender: "M", tasteCommunity: 1283, community: 1273, userId: 3685, age: 25}), [:SIMILAR_JACCARD {score: 0.32228915662650603}], (:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 4276, userId: 2105, age: 25})
+(:User:C1 {occupation: 5, gender: "M", tasteCommunity: 1283, community: 1273, userId: 3685, age: 25}), [:SIMILAR_JACCARD {score: 0.32160804020100503}], (:User:C1 {occupation: 20, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1628, age: 18})
+(:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1264, age: 25}), [:SIMILAR_JACCARD {score: 0.31785714285714284}], (:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1333, age: 25})
+(:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1264, age: 25}), [:SIMILAR_JACCARD {score: 0.3391812865497076}], (:User:C1 {occupation: 20, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1628, age: 18})
+(:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1586, age: 45}), [:SIMILAR_JACCARD {score: 0.331306990881459}], (:User:C1 {occupation: 6, gender: "F", tasteCommunity: 1283, community: 1273, userId: 1899, age: 45})
+(:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1586, age: 45}), [:SIMILAR_JACCARD {score: 0.35046728971962615}], (:User:C1 {occupation: 1, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1325, age: 25})
+(:User:C1 {occupation: 7, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1586, age: 45}), [:SIMILAR_JACCARD {score: 0.32447817836812143}], (:User:C1 {occupation: 17, gender: "M", tasteCommunity: 1283, community: 1273, userId: 1333, age: 25})
+(:User:C2 {occupation: 4, gender: "M", tasteCommunity: 3548, community: 5841, userId: 5842, age: 25}), [:SIMILAR_JACCARD {score: 0.375}], (:User:C2 {occupation: 7, gender: "M", tasteCommunity: 3548, community: 1348, userId: 1349, age: 50})
+(:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 2261, userId: 2262, age: 45}), [:SIMILAR_JACCARD {score: 0.3037037037037037}], (:User:C2 {occupation: 1, gender: "M", tasteCommunity: 3548, community: 5981, userId: 5982, age: 35})
+(:User:C2 {occupation: 7, gender: "M", tasteCommunity: 3548, community: 1348, userId: 1349, age: 50}), [:SIMILAR_JACCARD {score: 0.375}], (:User:C2 {occupation: 4, gender: "M", tasteCommunity: 3548, community: 5841, userId: 5842, age: 25})
+(:User:C2 {occupation: 7, gender: "M", tasteCommunity: 3548, community: 1348, userId: 1349, age: 50}), [:SIMILAR_JACCARD {score: 0.3333333333333333}], (:User:C2 {occupation: 4, gender: "M", tasteCommunity: 3548, community: 1577, userId: 1578, age: 18})
+(:User:C2 {occupation: 5, gender: "M", tasteCommunity: 3548, community: 2253, userId: 2254, age: 35}), [:SIMILAR_JACCARD {score: 0.3283582089552239}], (:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 129, userId: 130, age: 35})
+(:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 129, userId: 130, age: 35}), [:SIMILAR_JACCARD {score: 0.3283582089552239}], (:User:C2 {occupation: 5, gender: "M", tasteCommunity: 3548, community: 2253, userId: 2254, age: 35})
+(:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 129, userId: 130, age: 35}), [:SIMILAR_JACCARD {score: 0.32298136645962733}], (:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 5530, userId: 5531, age: 50})
+(:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 5530, userId: 5531, age: 50}), [:SIMILAR_JACCARD {score: 0.32298136645962733}], (:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 129, userId: 130, age: 35})
+(:User:C2 {occupation: 4, gender: "M", tasteCommunity: 3548, community: 4276, userId: 5908, age: 25}), [:SIMILAR_JACCARD {score: 0.29493087557603687}], (:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 129, userId: 130, age: 35})
+(:User:C2 {occupation: 4, gender: "M", tasteCommunity: 3548, community: 4276, userId: 5908, age: 25}), [:SIMILAR_JACCARD {score: 0.30392156862745096}], (:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 5530, userId: 5531, age: 50})
+(:User:C2 {occupation: 4, gender: "M", tasteCommunity: 3548, community: 4276, userId: 5908, age: 25}), [:SIMILAR_JACCARD {score: 0.2898089171974522}], (:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 868, userId: 3414, age: 25})
+(:User:C2 {occupation: 12, gender: "M", tasteCommunity: 3548, community: 4350, userId: 4351, age: 25}), [:SIMILAR_JACCARD {score: 0.28415300546448086}], (:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 129, userId: 130, age: 35})
+(:User:C2 {occupation: 1, gender: "M", tasteCommunity: 3548, community: 5981, userId: 5982, age: 35}), [:SIMILAR_JACCARD {score: 0.2972972972972973}], (:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 5530, userId: 5531, age: 50})
+(:User:C2 {occupation: 1, gender: "M", tasteCommunity: 3548, community: 5981, userId: 5982, age: 35}), [:SIMILAR_JACCARD {score: 0.3037037037037037}], (:User:C2 {occupation: 17, gender: "M", tasteCommunity: 3548, community: 2261, userId: 2262, age: 45})
+(:User:C3 {occupation: 17, gender: "M", tasteCommunity: 1771, community: 577, userId: 578, age: 18}), [:SIMILAR_JACCARD {score: 0.2962962962962963}], (:User:C3 {occupation: 19, gender: "M", tasteCommunity: 1771, community: 573, userId: 574, age: 25})
+(:User:C3 {occupation: 17, gender: "M", tasteCommunity: 1771, community: 577, userId: 578, age: 18}), [:SIMILAR_JACCARD {score: 0.3}], (:User:C3 {occupation: 20, gender: "M", tasteCommunity: 1771, community: 1990, userId: 1991, age: 25})
+(:User:C3 {occupation: 17, gender: "M", tasteCommunity: 1771, community: 577, userId: 578, age: 18}), [:SIMILAR_JACCARD {score: 0.2903225806451613}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1549, userId: 1550, age: 18})
+(:User:C3 {occupation: 2, gender: "M", tasteCommunity: 1771, community: 1002, userId: 1003, age: 25}), [:SIMILAR_JACCARD {score: 0.2558139534883721}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 5664, userId: 5665, age: 18})
+(:User:C3 {occupation: 2, gender: "M", tasteCommunity: 1771, community: 1002, userId: 1003, age: 25}), [:SIMILAR_JACCARD {score: 0.24444444444444444}], (:User:C3 {occupation: 1, gender: "M", tasteCommunity: 1771, community: 2837, userId: 2838, age: 18})
+(:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 5664, userId: 5665, age: 18}), [:SIMILAR_JACCARD {score: 0.2558139534883721}], (:User:C3 {occupation: 2, gender: "M", tasteCommunity: 1771, community: 1002, userId: 1003, age: 25})
+(:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 5664, userId: 5665, age: 18}), [:SIMILAR_JACCARD {score: 0.2641509433962264}], (:User:C3 {occupation: 11, gender: "M", tasteCommunity: 1771, community: 4701, userId: 4702, age: 25})
+(:User:C3 {occupation: 20, gender: "M", tasteCommunity: 1771, community: 1990, userId: 1991, age: 25}), [:SIMILAR_JACCARD {score: 0.25806451612903225}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1549, userId: 1550, age: 18})
+(:User:C3 {occupation: 20, gender: "M", tasteCommunity: 1771, community: 1990, userId: 1991, age: 25}), [:SIMILAR_JACCARD {score: 0.3}], (:User:C3 {occupation: 17, gender: "M", tasteCommunity: 1771, community: 577, userId: 578, age: 18})
+(:User:C3 {occupation: 20, gender: "M", tasteCommunity: 1771, community: 1990, userId: 1991, age: 25}), [:SIMILAR_JACCARD {score: 0.3076923076923077}], (:User:C3 {occupation: 19, gender: "M", tasteCommunity: 1771, community: 573, userId: 574, age: 25})
+(:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1549, userId: 1550, age: 18}), [:SIMILAR_JACCARD {score: 0.2903225806451613}], (:User:C3 {occupation: 17, gender: "M", tasteCommunity: 1771, community: 577, userId: 578, age: 18})
+(:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1549, userId: 1550, age: 18}), [:SIMILAR_JACCARD {score: 0.26666666666666666}], (:User:C3 {occupation: 5, gender: "F", tasteCommunity: 1771, community: 3757, userId: 3758, age: 35})
+(:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1549, userId: 1550, age: 18}), [:SIMILAR_JACCARD {score: 0.25}], (:User:C3 {occupation: 0, gender: "F", tasteCommunity: 1771, community: 1325, userId: 1326, age: 25})
+(:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1549, userId: 1550, age: 18}), [:SIMILAR_JACCARD {score: 0.3333333333333333}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1772, userId: 1773, age: 18})
+(:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1549, userId: 1550, age: 18}), [:SIMILAR_JACCARD {score: 0.25806451612903225}], (:User:C3 {occupation: 20, gender: "M", tasteCommunity: 1771, community: 1990, userId: 1991, age: 25})
+(:User:C3 {occupation: 5, gender: "F", tasteCommunity: 1771, community: 3757, userId: 3758, age: 35}), [:SIMILAR_JACCARD {score: 0.26666666666666666}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1549, userId: 1550, age: 18})
+(:User:C3 {occupation: 5, gender: "F", tasteCommunity: 1771, community: 3757, userId: 3758, age: 35}), [:SIMILAR_JACCARD {score: 0.23333333333333334}], (:User:C3 {occupation: 20, gender: "M", tasteCommunity: 1771, community: 1990, userId: 1991, age: 25})
+(:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1772, userId: 1773, age: 18}), [:SIMILAR_JACCARD {score: 0.3333333333333333}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1549, userId: 1550, age: 18})
+(:User:C3 {occupation: 1, gender: "M", tasteCommunity: 1771, community: 2837, userId: 2838, age: 18}), [:SIMILAR_JACCARD {score: 0.24444444444444444}], (:User:C3 {occupation: 2, gender: "M", tasteCommunity: 1771, community: 1002, userId: 1003, age: 25})
+(:User:C3 {occupation: 11, gender: "M", tasteCommunity: 1771, community: 4701, userId: 4702, age: 25}), [:SIMILAR_JACCARD {score: 0.2391304347826087}], (:User:C3 {occupation: 2, gender: "M", tasteCommunity: 1771, community: 1002, userId: 1003, age: 25})
+(:User:C3 {occupation: 11, gender: "M", tasteCommunity: 1771, community: 4701, userId: 4702, age: 25}), [:SIMILAR_JACCARD {score: 0.2641509433962264}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 5664, userId: 5665, age: 18})
+(:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1401, userId: 1402, age: 18}), [:SIMILAR_JACCARD {score: 0.30612244897959184}], (:User:C3 {occupation: 0, gender: "F", tasteCommunity: 1771, community: 1325, userId: 1326, age: 25})
+(:User:C3 {occupation: 19, gender: "M", tasteCommunity: 1771, community: 573, userId: 574, age: 25}), [:SIMILAR_JACCARD {score: 0.2222222222222222}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1772, userId: 1773, age: 18})
+(:User:C3 {occupation: 19, gender: "M", tasteCommunity: 1771, community: 573, userId: 574, age: 25}), [:SIMILAR_JACCARD {score: 0.2962962962962963}], (:User:C3 {occupation: 17, gender: "M", tasteCommunity: 1771, community: 577, userId: 578, age: 18})
+(:User:C3 {occupation: 19, gender: "M", tasteCommunity: 1771, community: 573, userId: 574, age: 25}), [:SIMILAR_JACCARD {score: 0.3076923076923077}], (:User:C3 {occupation: 20, gender: "M", tasteCommunity: 1771, community: 1990, userId: 1991, age: 25})
+(:User:C3 {occupation: 0, gender: "F", tasteCommunity: 1771, community: 1325, userId: 1326, age: 25}), [:SIMILAR_JACCARD {score: 0.25}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1549, userId: 1550, age: 18})
+(:User:C3 {occupation: 0, gender: "F", tasteCommunity: 1771, community: 1325, userId: 1326, age: 25}), [:SIMILAR_JACCARD {score: 0.30612244897959184}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 1401, userId: 1402, age: 18})
+(:User:C3 {occupation: 0, gender: "F", tasteCommunity: 1771, community: 1325, userId: 1326, age: 25}), [:SIMILAR_JACCARD {score: 0.2127659574468085}], (:User:C3 {occupation: 4, gender: "M", tasteCommunity: 1771, community: 5664, userId: 5665, age: 18})
+(:User:C4 {occupation: 4, gender: "M", tasteCommunity: 3845, community: 69, userId: 70, age: 18}), [:SIMILAR_JACCARD {score: 0.32}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 369, userId: 370, age: 18})
+(:User:C4 {occupation: 4, gender: "M", tasteCommunity: 3845, community: 69, userId: 70, age: 18}), [:SIMILAR_JACCARD {score: 0.32727272727272727}], (:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 3222, userId: 3223, age: 25})
+(:User:C4 {occupation: 4, gender: "M", tasteCommunity: 3845, community: 69, userId: 70, age: 18}), [:SIMILAR_JACCARD {score: 0.3409090909090909}], (:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 4066, userId: 4067, age: 45})
+(:User:C4 {occupation: 4, gender: "M", tasteCommunity: 3845, community: 69, userId: 70, age: 18}), [:SIMILAR_JACCARD {score: 0.3188405797101449}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 1678, userId: 1679, age: 25})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 3850, userId: 3851, age: 25}), [:SIMILAR_JACCARD {score: 0.3584905660377358}], (:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 3222, userId: 3223, age: 25})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 3850, userId: 3851, age: 25}), [:SIMILAR_JACCARD {score: 0.42857142857142855}], (:User:C4 {occupation: 1, gender: "M", tasteCommunity: 3845, community: 1410, userId: 1411, age: 35})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 3850, userId: 3851, age: 25}), [:SIMILAR_JACCARD {score: 0.3488372093023256}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 2779, userId: 2780, age: 25})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 3850, userId: 3851, age: 25}), [:SIMILAR_JACCARD {score: 0.32558139534883723}], (:User:C4 {occupation: 13, gender: "F", tasteCommunity: 3845, community: 1268, userId: 1269, age: 56})
+(:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 2779, userId: 2780, age: 25}), [:SIMILAR_JACCARD {score: 0.32432432432432434}], (:User:C4 {occupation: 13, gender: "F", tasteCommunity: 3845, community: 1268, userId: 1269, age: 56})
+(:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 2779, userId: 2780, age: 25}), [:SIMILAR_JACCARD {score: 0.3157894736842105}], (:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 4066, userId: 4067, age: 45})
+(:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 2779, userId: 2780, age: 25}), [:SIMILAR_JACCARD {score: 0.3191489361702128}], (:User:C4 {occupation: 1, gender: "M", tasteCommunity: 3845, community: 1410, userId: 1411, age: 35})
+(:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 2779, userId: 2780, age: 25}), [:SIMILAR_JACCARD {score: 0.3488372093023256}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 3850, userId: 3851, age: 25})
+(:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 369, userId: 370, age: 18}), [:SIMILAR_JACCARD {score: 0.3023255813953488}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 1768, userId: 1769, age: 25})
+(:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 369, userId: 370, age: 18}), [:SIMILAR_JACCARD {score: 0.32}], (:User:C4 {occupation: 4, gender: "M", tasteCommunity: 3845, community: 69, userId: 70, age: 18})
+(:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 369, userId: 370, age: 18}), [:SIMILAR_JACCARD {score: 0.3}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 3850, userId: 3851, age: 25})
+(:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 369, userId: 370, age: 18}), [:SIMILAR_JACCARD {score: 0.2898550724637681}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 1678, userId: 1679, age: 25})
+(:User:C4 {occupation: 13, gender: "F", tasteCommunity: 3845, community: 1268, userId: 1269, age: 56}), [:SIMILAR_JACCARD {score: 0.32558139534883723}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 3850, userId: 3851, age: 25})
+(:User:C4 {occupation: 13, gender: "F", tasteCommunity: 3845, community: 1268, userId: 1269, age: 56}), [:SIMILAR_JACCARD {score: 0.32432432432432434}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 2779, userId: 2780, age: 25})
+(:User:C4 {occupation: 1, gender: "M", tasteCommunity: 3845, community: 1410, userId: 1411, age: 35}), [:SIMILAR_JACCARD {score: 0.42857142857142855}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 3850, userId: 3851, age: 25})
+(:User:C4 {occupation: 1, gender: "M", tasteCommunity: 3845, community: 1410, userId: 1411, age: 35}), [:SIMILAR_JACCARD {score: 0.3283582089552239}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 596, userId: 597, age: 35})
+(:User:C4 {occupation: 1, gender: "M", tasteCommunity: 3845, community: 1410, userId: 1411, age: 35}), [:SIMILAR_JACCARD {score: 0.3191489361702128}], (:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 4066, userId: 4067, age: 45})
+(:User:C4 {occupation: 1, gender: "M", tasteCommunity: 3845, community: 1410, userId: 1411, age: 35}), [:SIMILAR_JACCARD {score: 0.3191489361702128}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 2779, userId: 2780, age: 25})
+(:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 4066, userId: 4067, age: 45}), [:SIMILAR_JACCARD {score: 0.3409090909090909}], (:User:C4 {occupation: 4, gender: "M", tasteCommunity: 3845, community: 69, userId: 70, age: 18})
+(:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 4066, userId: 4067, age: 45}), [:SIMILAR_JACCARD {score: 0.2894736842105263}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 1768, userId: 1769, age: 25})
+(:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 4066, userId: 4067, age: 45}), [:SIMILAR_JACCARD {score: 0.3157894736842105}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 2779, userId: 2780, age: 25})
+(:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 4066, userId: 4067, age: 45}), [:SIMILAR_JACCARD {score: 0.3191489361702128}], (:User:C4 {occupation: 1, gender: "M", tasteCommunity: 3845, community: 1410, userId: 1411, age: 35})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 1678, userId: 1679, age: 25}), [:SIMILAR_JACCARD {score: 0.3188405797101449}], (:User:C4 {occupation: 4, gender: "M", tasteCommunity: 3845, community: 69, userId: 70, age: 18})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 1678, userId: 1679, age: 25}), [:SIMILAR_JACCARD {score: 0.2898550724637681}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 369, userId: 370, age: 18})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 1678, userId: 1679, age: 25}), [:SIMILAR_JACCARD {score: 0.2972972972972973}], (:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 3222, userId: 3223, age: 25})
+(:User:C4 {occupation: 16, gender: "M", tasteCommunity: 3845, community: 505, userId: 506, age: 25}), [:SIMILAR_JACCARD {score: 0.288135593220339}], (:User:C4 {occupation: 4, gender: "M", tasteCommunity: 3845, community: 69, userId: 70, age: 18})
+(:User:C4 {occupation: 16, gender: "M", tasteCommunity: 3845, community: 505, userId: 506, age: 25}), [:SIMILAR_JACCARD {score: 0.2692307692307692}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 1768, userId: 1769, age: 25})
+(:User:C4 {occupation: 16, gender: "M", tasteCommunity: 3845, community: 505, userId: 506, age: 25}), [:SIMILAR_JACCARD {score: 0.2857142857142857}], (:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 3222, userId: 3223, age: 25})
+(:User:C4 {occupation: 16, gender: "M", tasteCommunity: 3845, community: 505, userId: 506, age: 25}), [:SIMILAR_JACCARD {score: 0.27586206896551724}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 369, userId: 370, age: 18})
+(:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 3222, userId: 3223, age: 25}), [:SIMILAR_JACCARD {score: 0.3584905660377358}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 3850, userId: 3851, age: 25})
+(:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 3222, userId: 3223, age: 25}), [:SIMILAR_JACCARD {score: 0.32727272727272727}], (:User:C4 {occupation: 4, gender: "M", tasteCommunity: 3845, community: 69, userId: 70, age: 18})
+(:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 3222, userId: 3223, age: 25}), [:SIMILAR_JACCARD {score: 0.2972972972972973}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 1678, userId: 1679, age: 25})
+(:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 3222, userId: 3223, age: 25}), [:SIMILAR_JACCARD {score: 0.3}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 596, userId: 597, age: 35})
+(:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 1768, userId: 1769, age: 25}), [:SIMILAR_JACCARD {score: 0.2972972972972973}], (:User:C4 {occupation: 13, gender: "F", tasteCommunity: 3845, community: 1268, userId: 1269, age: 56})
+(:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 1768, userId: 1769, age: 25}), [:SIMILAR_JACCARD {score: 0.3023255813953488}], (:User:C4 {occupation: 17, gender: "M", tasteCommunity: 3845, community: 369, userId: 370, age: 18})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 596, userId: 597, age: 35}), [:SIMILAR_JACCARD {score: 0.3283582089552239}], (:User:C4 {occupation: 1, gender: "M", tasteCommunity: 3845, community: 1410, userId: 1411, age: 35})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 596, userId: 597, age: 35}), [:SIMILAR_JACCARD {score: 0.3}], (:User:C4 {occupation: 20, gender: "M", tasteCommunity: 3845, community: 3222, userId: 3223, age: 25})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 596, userId: 597, age: 35}), [:SIMILAR_JACCARD {score: 0.3076923076923077}], (:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 3850, userId: 3851, age: 25})
+(:User:C4 {occupation: 12, gender: "M", tasteCommunity: 3845, community: 596, userId: 597, age: 35}), [:SIMILAR_JACCARD {score: 0.30303030303030304}], (:User:C4 {occupation: 4, gender: "M", tasteCommunity: 3845, community: 69, userId: 70, age: 18})
+graphName, database, databaseLocation, memoryUsage, sizeInBytes, nodeCount, relationshipCount, configuration, density, creationTime, modificationTime, schema, schemaWithOrientation
+"userSimilarity", "neo4j", "local", "", -1, 6040, 100000, {relationshipProjection: {SIMILAR: {aggregation: "DEFAULT", orientation: "UNDIRECTED", type: "SIMILAR", properties: {weight: {property: "weight", aggregation: "DEFAULT", defaultValue: NULL}}, indexInverse: FALSE}}, jobId: "78c45961-b980-4680-96b2-6b638ca5cbc0", nodeProjection: {User: {properties: {}, label: "User"}}, relationshipProperties: {}, creationTime: 2026-12-01T23:46:10.468214956Z, validateRelationships: FALSE, logProgress: TRUE, readConcurrency: 4, sudo: FALSE, nodeProperties: {}}, 0.002741561747098605, 2026-12-01T23:46:10.468214956Z, 2026-12-01T23:46:10.496888283Z, {graphProperties: {}, relationships: {SIMILAR: {weight: "Float (DefaultValue(NaN), PERSISTENT, Aggregation.NONE)"}}, nodes: {User: {}}}, {graphProperties: {}, relationships: {SIMILAR: {properties: {weight: "Float (DefaultValue(NaN), PERSISTENT, Aggregation.NONE)"}, direction: "UNDIRECTED"}}, nodes: {User: {}}}
+graphName, database, databaseLocation, memoryUsage, sizeInBytes, nodeCount, relationshipCount, configuration, density, creationTime, modificationTime, schema, schemaWithOrientation
+"likes", "neo4j", "local", "", -1, 9571, 635661, {jobId: "34443ce6-5c97-4a1e-a5c4-d41cb1b97a1f", creationTime: 2026-12-01T23:48:07.245483781Z, query: "MATCH (u:User)-[r:RATED]->(m:Movie)
+WHERE r.rating >= 4
+WITH gds.graph.project('likes', u, m, {
+  sourceNodeLabels: labels(u),
+  targetNodeLabels: labels(m)
+}) AS g
+RETURN g.graphName AS graphName, g.nodeCount AS nodeCount, g.relationshipCount AS relationshipCount", inverseIndexedRelationshipTypes: [], logProgress: TRUE, readConcurrency: 4, undirectedRelationshipTypes: []}, 0.00693994954062183, 2026-12-01T23:48:07.245483781Z, 2026-12-01T23:48:13.891208431Z, {graphProperties: {}, relationships: {SIMILAR_JACCARD: {score: "Float (DefaultValue(NaN), TRANSIENT, Aggregation.NONE)"}, __ALL__: {}}, nodes: {Movie: {}, User: {}}}, {graphProperties: {}, relationships: {SIMILAR_JACCARD: {properties: {score: "Float (DefaultValue(NaN), TRANSIENT, Aggregation.NONE)"}, direction: "DIRECTED"}, __ALL__: {properties: {}, direction: "DIRECTED"}}, nodes: {Movie: {}, User: {}}}
+graphName, nodeCount, relationshipCount
+"userGraph", 6040, 100000
+componentId, size
+9, 1220
+fromUser, toUser, hops, intermediateUsers, path
+4277, 5831, 1, 0, [4277, 5831]
+4277, 19, 1, 0, [4277, 19]
+19, 23, 2, 1, [19, 4277, 23]
+42, 97, 3, 2, [42, 4277, 4169, 97]
+199, 4277, 1, 0, [199, 4277]
+4448, 577, 2, 1, [4448, 4277, 577]
+fromUser, toUser, hops, totalCost, path
+19, 23, 2, 0.0167, [19, 4277, 23]
+paths, avgHops, medianHops, p90Hops, maxHops
+24380, 1.96, 2.0, 2.0, 3.0
+hops, paths
+1, 1203
+2, 23046
+3, 131
+graphName
+"likesPaths"
+relationshipsWritten
+60380
+relationshipsWritten
+120760
+componentCount, largestComponent
+1, 6038
+totalPaths, avgHops, distribution
+120740, 3.99, [[1, 320], [2, 4756], [3, 26630], [4, 57314], [5, 27307], [6, 4254], [7, 159]]
+graphName
+"likesPaths"
+graphName, database, databaseLocation, memoryUsage, sizeInBytes, nodeCount, relationshipCount, configuration, density, creationTime, modificationTime, schema, schemaWithOrientation
+"userGraph", "neo4j", "local", "", -1, 6040, 100000, {relationshipProjection: {SIMILAR: {aggregation: "DEFAULT", orientation: "UNDIRECTED", type: "SIMILAR", properties: {weight: {property: "weight", aggregation: "DEFAULT", defaultValue: NULL}, cost: {property: "cost", aggregation: "DEFAULT", defaultValue: NULL}}, indexInverse: FALSE}}, jobId: "5fa9807b-770c-48a7-9ff1-d1534316a20d", nodeProjection: {User: {properties: {}, label: "User"}}, relationshipProperties: {}, creationTime: 2026-12-01T23:57:50.347963778Z, validateRelationships: FALSE, logProgress: TRUE, readConcurrency: 4, sudo: FALSE, nodeProperties: {}}, 0.002741561747098605, 2026-12-01T23:57:50.347963778Z, 2026-12-01T23:57:50.376106910Z, {graphProperties: {}, relationships: {SIMILAR: {weight: "Float (DefaultValue(NaN), PERSISTENT, Aggregation.NONE)", cost: "Float (DefaultValue(NaN), PERSISTENT, Aggregation.NONE)"}}, nodes: {User: {}}}, {graphProperties: {}, relationships: {SIMILAR: {properties: {weight: "Float (DefaultValue(NaN), PERSISTENT, Aggregation.NONE)", cost: "Float (DefaultValue(NaN), PERSISTENT, Aggregation.NONE)"}, direction: "UNDIRECTED"}}, nodes: {User: {}}}
+elapsed 1076.67 s

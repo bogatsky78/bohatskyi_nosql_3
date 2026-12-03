@@ -1,0 +1,19 @@
+batches, total, timeTaken, committedOperations, failedOperations, errorMessages
+101, 1000209, 27, 1000209, 0, {}
+users
+6040
+movies
+3883
+genres
+18
+ratings
+1000209
+has_genre
+6408
+duplicate_users
+0
+duplicate_movies
+0
+duplicate_ratings
+0
+elapsed 31.19 s
